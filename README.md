@@ -81,11 +81,10 @@ fn main() {
 
 ---
 
-### 📊 GitHub Analytics
+### 📊 Language Distribution & Core Domains
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jeyfreck&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Alexander's GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeyfreck&layout=compact&theme=tokyonight&hide=html,css,scss&hide_border=true" alt="Most Used Languages" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeyfreck&layout=compact&langs_count=8&theme=tokyonight&hide=html,css,scss&hide_border=true" alt="Most Used Languages" width="58%" />
 </p>
 
 ---
