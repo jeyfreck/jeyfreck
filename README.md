@@ -77,7 +77,7 @@ fn main() {
 | 🚗 **[SistemaGestionParqueos](https://github.com/jeyfreck/SistemaGestionParqueos)** | Enterprise parking & automated billing system built on **5-Layer Clean Architecture** with real-time KPI occupancy dashboards, dynamic tariff calculation, and hybrid web/mobile delivery. | `C#` `.NET 9` `EF Core 9` `SQL Server` `Ionic` `Angular` `TypeScript` |
 | 📚 **[ExamenBiblioteca](https://github.com/jeyfreck/ExamenBiblioteca)** | Full-stack library & loan management platform implementing **N-Layer Architecture**, **Generic Repository + Unit of Work**, **AutoMapper**, transactional T-SQL constraints, and an Angular 18 SPA. | `C#` `.NET 10` `EF Core 10` `SQL Server` `Angular 18` `Bootstrap 5` |
 | 🛒 **[E-commerce-Backend](https://github.com/jeyfreck/E-commerce-Backend)** | Modular e-commerce RESTful API covering product catalog, inventory, carts, orders, payments, reviews, **Spring AOP** execution logging, and **JPA `@EntityListeners`** lifecycle auditing. | `Java 17` `Spring Boot 3` `Spring Security` `JPA / Hibernate` `MySQL` |
-| 🏥 **[ChronicTrackBackend](https://github.com/jeyfreck/ChronicTrackBackend)** | Healthcare backend for chronic disease monitoring, clinical consultations, symptom tracking, stateless **JWT** role security, and scheduled **SMTP** medication & appointment alerts. | `Java` `Spring Boot` `Spring Security` `MongoDB` `JWT` |
+| 🏥 **[ChronicTrackBackend](https://github.com/jeyfreck/ChronicTrackBackend)** | Healthcare backend for chronic disease monitoring, clinical consultations, symptom tracking, stateless **JWT** role security, **iTextPDF** clinical exports, and scheduled **SMTP** patient alerts. | `Java 17` `Spring Boot 3` `Spring Security` `JPA / Hibernate` `PostgreSQL` |
 
 ---
 
